@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3251","@web Client app login using special locators","","2026-05-08","passed","2026-05-08","","clientappspl.spec.js","",""
+"","3218","@web Client app login","","2026-05-08","passed","2026-05-08","","clientapp.spec.js","",""

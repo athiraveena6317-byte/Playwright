@@ -1,0 +1,89 @@
+Playwright initial set up:
+- npm init plywright
+- npx playwright test
+
+
+API Testing
+---------------------
+- BE function maps to an URL
+- BE function is accessed by front end by '/' mapping
+- POST request - 201 - success
+- GET request - 200 - success
+
+Jenkins installation:
+1. Install jdk version 21 using command line(deb file)
+2. Close the terminal. In the same folder, run: java -jar jenkins.war
+3. Copy the password
+4. Open http://localhost:8080/ in browser
+5. Paste the password and click on install suggested plugins
+6. Wait for admin set up
+7. Skip and continue as admin
+8. Click on start using jenkins
+9. Configure jenkins:
+- In the configure section - General - Parameters - Add Script
+- In the Genral - Advanced section, add custom workspace directory
+- In the Build STeps section - add excecute shell command - npm run $Script
+- 
+
+to get the password again goto home/.jenkins/secrets/admin password
+
+Allure reporting:
+1. allure installation command(install allure-playwright in package.json) - npm install -D allure-playwright
+2. To get allure result - npx playwright test --grep "@web" --reporter=line,allure-playwright (line report)
+3. To generate allure report - allure generate ./allure -results --clean
+4. If command not found - npm install-g allure-commandline --save-dev
+5. After installation - allure --version, again run - allure generate ./allure -results --clean
+6. To open report -  allure open ./allure-report
+
+Type Script:
+- Javascript+additional features
+- JS - used in node, xpress, react
+- JS is flexible, data types specification not required
+
+Comparison with Javascript:
+- used in angular
+- Static typing and strong typing (data type need to be specified)
+- enhanced code quality
+- tooling
+
+Type script installation:
+1. npm install -g typescript
+2. create folder for ts and js (refer vs code - demo.js and demo1.ts)
+
+BDD:
+Refer cucumber.io
+Cucumber is a tool for running automated acceptance tests, written in plain language. Because they're written in plain language, they can be read by anyone on your team, improving communication, collaboration and trust.
+
+installation:
+- npm install @cucumber/cucumber
+- From extensions install Gherkin (Given,When,Then)
+
+Hooks - check cucumber.io
+support file to write the scripts before, after scenarios
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
